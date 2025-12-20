@@ -1,4 +1,4 @@
-package com.sergio.listapp.data
+package com.sergio.listapp.repository
 
 import com.sergio.listapp.model.AliasRequest
 import com.sergio.listapp.model.ShortenedLink

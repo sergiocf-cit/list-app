@@ -1,8 +1,8 @@
-package com.sergio.listapp
+package com.sergio.listapp.presentation
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.sergio.listapp.data.UrlRepository
+import com.sergio.listapp.repository.UrlRepository
 import com.sergio.listapp.model.ShortenedLink
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -15,7 +15,7 @@ data class UiState(
     val history: List<ShortenedLink> = emptyList()
 )
 
-class MainViewModel(private val repository: UrlRepository) : ViewModel() {
+class UrlShortenerScreenViewModel(private val repository: UrlRepository) : ViewModel() {
 
     private val _uiState = MutableStateFlow(UiState())
     val uiState: StateFlow<UiState> = _uiState.asStateFlow()

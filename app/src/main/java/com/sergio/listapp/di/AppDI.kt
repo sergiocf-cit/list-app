@@ -1,8 +1,8 @@
 package com.sergio.listapp.di
 
-import com.sergio.listapp.MainViewModel
-import com.sergio.listapp.data.UrlRepository
-import com.sergio.listapp.data.UrlShortenerApi
+import com.sergio.listapp.presentation.UrlShortenerScreenViewModel
+import com.sergio.listapp.repository.UrlRepository
+import com.sergio.listapp.repository.UrlShortenerApi
 import org.koin.androidx.viewmodel.dsl.viewModel
 import org.koin.dsl.module
 import retrofit2.Retrofit
@@ -22,5 +22,5 @@ val appModule = module {
     single { UrlRepository(get()) }
 
     // ViewModel
-    viewModel { MainViewModel(get()) }
+    viewModel { UrlShortenerScreenViewModel(get()) }
 }

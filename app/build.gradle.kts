@@ -5,6 +5,7 @@ plugins {
 }
 
 android {
+
     namespace = "com.sergio.listapp"
     compileSdk {
         version = release(36)
@@ -62,6 +63,21 @@ dependencies {
     implementation("io.insert-koin:koin-androidx-compose:3.5.0")
 
     // Retrofit (Networking)
-    implementation("com.squareup.retrofit2:retrofit:2.9.0")
-    implementation("com.squareup.retrofit2:converter-gson:2.9.0")
+    implementation("com.squareup.retrofit2:retrofit:3.0.0")
+    implementation("com.squareup.retrofit2:converter-gson:3.0.0")
+
+    // Unit Testing
+    testImplementation("junit:junit:4.13.2")
+    testImplementation("io.mockk:mockk:1.13.5")
+    testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.7.3")
+
+
+
+    androidTestImplementation("androidx.compose.ui:ui-test-junit4:1.5.0")
+    debugImplementation("androidx.compose.ui:ui-test-manifest:1.5.0")
+    // MockWebServer (to simulate API responses)
+    androidTestImplementation("com.squareup.okhttp3:mockwebserver:4.11.0")
+
+    // Koin Testing tools
+    androidTestImplementation("io.insert-koin:koin-test:3.5.0")
 }

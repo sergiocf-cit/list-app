@@ -14,13 +14,12 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import com.sergio.listapp.MainViewModel
 import org.koin.androidx.compose.koinViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun UrlShortenerScreen(
-    viewModel: MainViewModel = koinViewModel()
+    viewModel: UrlShortenerScreenViewModel = koinViewModel()
 ) {
     val uiState by viewModel.uiState.collectAsState()
     val urlInput by viewModel.urlInput.collectAsState()
