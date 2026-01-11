@@ -40,7 +40,7 @@ Android URL shortener app built with Jetpack Compose and Kotlin. Uses a remote A
 
 ### Key Dependencies
 - **Koin**: Dependency injection (version 3.5.0)
-- **Retrofit**: HTTP client (version 2.9.0) with Gson converter
+- **Retrofit**: HTTP client (version 3.0.0) with Gson converter
 - **Jetpack Compose**: UI framework with Material3
 
 ### Data Flow
